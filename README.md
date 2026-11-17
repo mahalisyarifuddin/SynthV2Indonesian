@@ -11,8 +11,13 @@ Earlier attempts at Indonesian singing required splitting notes and mixing note 
 This is community-made support, not a new official Indonesian language mode or voice database. The dictionary lives under Spanish, but its pronunciations use X-SAMPA.
 
 The repository includes:
-- **`SynthV2Indonesian.json`**: An Indonesian pronunciation dictionary with 6,473 entries.
+- **`SynthV2Indonesian.json`**: An Indonesian pronunciation dictionary with 33,534 entries.
+- **`SynthV2Indonesian-syllables.json`**: A syllable dictionary with 58,580 entries, covering all possible Indonesian syllables.
 - **`id-id.txt`**: A Bahasa Indonesia UI translation.
+
+`SynthV2Indonesian.json` has been remade from the ground up. Its entries were cross-validated against real Indonesian texts and song lyrics rather than compiled from a word list alone, and the file is plain JSON with nothing editor-specific in its structure, so the same data is usable for other computational linguistics tasks as well.
+
+Synthesizer V has a known issue, still present today, where syllable splitting through custom dictionaries does not work as intended. `SynthV2Indonesian-syllables.json` exists because of that: it gives every Indonesian syllable its own entry, so a word spread across several notes can be matched syllable by syllable instead of relying on the editor's splitter.
 
 This will be a living, breathing repository, following Synthesizer V updates with dictionary corrections, translation changes, and compatibility fixes.
 
@@ -22,8 +27,8 @@ This will be a living, breathing repository, following Synthesizer V updates wit
 Use **Synthesizer V Studio 2 Pro 2.3.0 or later**. Dreamtonics notes that many 2.3.0 features require **voice version 205**; update supported voices through the Product Manager and check availability for your voice provider.
 
 ### Install the dictionary
-1. Download [`SynthV2Indonesian.json`](SynthV2Indonesian.json).
-2. Close Synthesizer V Studio 2 and copy the file into the Spanish dictionary folder below. Create the folder if needed.
+1. Download [`SynthV2Indonesian.json`](SynthV2Indonesian.json) and [`SynthV2Indonesian-syllables.json`](SynthV2Indonesian-syllables.json).
+2. Close Synthesizer V Studio 2 and copy both files into the Spanish dictionary folder below. Create the folder if needed.
 
 **Windows**
 ```text
@@ -37,11 +42,17 @@ C:\Users\<username>\AppData\Roaming\Dreamtonics\Synthesizer V Studio 2\dicts\spa
 
 Replace `<username>` with your account name.
 
-3. Reopen Synthesizer V Studio 2. Set the relevant notes to **Spanish** and select the installed Indonesian dictionary in the Dictionary panel.
-4. Enable **Use X-SAMPA symbols** in the Dictionary panel so the entries are interpreted as X-SAMPA, not simplified Spanish phonemes. The Notes panel has the same option for viewing and editing note phonemes.
-5. Enter Indonesian lyrics. Check the resulting phonemes and listen back; adjust entries or note phonemes where needed.
+3. Reopen Synthesizer V Studio 2. Set the relevant notes to **Spanish** and select the installed Indonesian dictionary in the Dictionary panel. The two files appear there as separate dictionaries, so pick the one that matches what you are doing.
+4. Enter Indonesian lyrics. Check the resulting phonemes and listen back; adjust entries or note phonemes where needed.
 
-The dictionary contains word-to-pronunciation entries, not a complete Indonesian spelling-to-sound engine. For words it doesn't cover, add an entry in the Dictionary panel or enter X-SAMPA phonemes manually. Normal musical syllable splitting is still useful when a word spans several notes; the change is that you no longer need to split notes just to borrow sounds from different languages.
+Each entry declares `"phoneset": "xsampa"`, so as soon as a lyric matches an entry, the editor reads that entry as X-SAMPA on its own. Nothing else needs to be switched on for the dictionary to take effect.
+
+The dictionary contains word-to-pronunciation entries, not a complete Indonesian spelling-to-sound engine. For words it doesn't cover, add an entry in the Dictionary panel or enter X-SAMPA phonemes manually. Normal musical syllable splitting is still needed when a word spans several notes; the change is that you no longer need to split notes just to borrow sounds from different languages.
+
+### Words across several notes
+Because syllable splitting through custom dictionaries is still unreliable, `SynthV2Indonesian-syllables.json` covers every Indonesian syllable as an entry of its own. When a word spans more than one note, each note can hold one syllable and still resolve to the intended phonemes. Keys are written the way the syllables are spelled, including the digraphs `ny`, `ng`, `sy`, and `kh`; entries with a leading `?` cover glottal-stop onsets.
+
+Both files describe the same phoneme inventory, so the tables below apply to either one.
 
 ### Install the UI translation (Windows)
 1. Download [`id-id.txt`](id-id.txt).
@@ -56,7 +67,7 @@ C:\ProgramData\Dreamtonics\Synthesizer V Studio 2\translations
 The UI translation and pronunciation dictionary are separate. You can use either without installing the other. The UI path above is for Windows; the macOS paths in this README cover the dictionary only.
 
 ## Phoneme Inventories and Examples
-The supplied dictionary uses **32 distinct X-SAMPA tokens**. These tables describe the actual entries, including glides, a glottal stop, and unreleased stop variants. Tokens are case-sensitive: `j` and `J` are different sounds. Separate tokens with spaces.
+The supplied dictionaries use **32 distinct X-SAMPA tokens**. These tables describe the actual entries, including glides, a glottal stop, and unreleased stop variants. Tokens are case-sensitive: `j` and `J` are different sounds. Separate tokens with spaces.
 
 ### Vowels
 | Token | Sound | Dictionary example | Stored pronunciation |
@@ -125,7 +136,7 @@ For a correction or new word, follow the dictionary's existing format:
 }
 ```
 
-Entries belong inside the JSON file's top-level `data` array. Keep the JSON valid, including commas between entries.
+Entries belong inside the JSON file's top-level `data` array. Keep the JSON valid, including commas between entries. The same plain layout is what makes the files reusable outside the editor: a key, a space-separated X-SAMPA string, and the name of the phoneset, so a script or another tool can read them directly.
 
 ## License
 The Indonesian support files in this repository are licensed under the [MIT License](LICENSE).

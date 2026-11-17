@@ -11,8 +11,13 @@ Sebelumnya, membuat vokal bahasa Indonesia memerlukan pemecahan not dan pencampu
 Dukungan ini dibuat oleh komunitas, bukan mode bahasa Indonesia atau basis data suara resmi yang baru. Kamus ditempatkan di folder bahasa Spanyol, tetapi pelafalannya memakai X-SAMPA.
 
 Repositori ini berisi:
-- **`SynthV2Indonesian.json`**: Kamus pelafalan bahasa Indonesia dengan 6.473 entri.
+- **`SynthV2Indonesian.json`**: Kamus pelafalan bahasa Indonesia dengan 33.534 entri.
+- **`SynthV2Indonesian-syllables.json`**: Kamus suku kata dengan 58.580 entri, mencakup semua suku kata bahasa Indonesia yang mungkin.
 - **`id-id.txt`**: Terjemahan antarmuka bahasa Indonesia.
+
+`SynthV2Indonesian.json` dibuat ulang dari awal. Entrinya divalidasi silang memakai teks dan lirik lagu bahasa Indonesia yang nyata, bukan hanya disusun dari daftar kata, dan berkasnya berupa JSON biasa tanpa struktur khusus editor, sehingga data yang sama juga bisa dipakai untuk tugas linguistik komputasional lain.
+
+Synthesizer V memiliki masalah yang diketahui dan masih berlangsung hingga kini: pemecahan suku kata melalui kamus kustom tidak bekerja sebagaimana mestinya. `SynthV2Indonesian-syllables.json` dibuat karena itu: setiap suku kata bahasa Indonesia punya entrinya sendiri, sehingga kata yang dinyanyikan pada beberapa not bisa dicocokkan suku kata demi suku kata tanpa bergantung pada pemecah otomatis editor.
 
 Repositori ini akan terus hidup dan berkembang mengikuti pembaruan Synthesizer V, dengan perbaikan kamus, perubahan terjemahan, dan penyesuaian kompatibilitas.
 
@@ -22,8 +27,8 @@ Repositori ini akan terus hidup dan berkembang mengikuti pembaruan Synthesizer V
 Gunakan **Synthesizer V Studio 2 Pro 2.3.0 atau yang lebih baru**. Menurut Dreamtonics, banyak fitur 2.3.0 memerlukan **suara versi 205**. Perbarui suara yang didukung melalui Product Manager dan periksa ketersediaan pembaruan dari penyedia suara Anda.
 
 ### Memasang kamus
-1. Unduh [`SynthV2Indonesian.json`](SynthV2Indonesian.json).
-2. Tutup Synthesizer V Studio 2, lalu salin berkas ke folder kamus bahasa Spanyol berikut. Buat folder tersebut jika belum ada.
+1. Unduh [`SynthV2Indonesian.json`](SynthV2Indonesian.json) dan [`SynthV2Indonesian-syllables.json`](SynthV2Indonesian-syllables.json).
+2. Tutup Synthesizer V Studio 2, lalu salin kedua berkas ke folder kamus bahasa Spanyol berikut. Buat folder tersebut jika belum ada.
 
 **Windows**
 ```text
@@ -37,11 +42,17 @@ C:\Users\<username>\AppData\Roaming\Dreamtonics\Synthesizer V Studio 2\dicts\spa
 
 Ganti `<username>` dengan nama akun Anda.
 
-3. Buka kembali Synthesizer V Studio 2. Atur bahasa not yang akan digunakan ke **Spanish** (bahasa Spanyol), lalu pilih kamus bahasa Indonesia yang sudah dipasang pada panel Dictionary.
-4. Aktifkan **Use X-SAMPA symbols** pada panel Dictionary agar entri dibaca sebagai X-SAMPA, bukan fonem sederhana bahasa Spanyol. Opsi yang sama tersedia pada panel Notes untuk melihat dan menyunting fonem not.
-5. Masukkan lirik bahasa Indonesia. Periksa fonem yang dihasilkan dan dengarkan hasilnya. Sesuaikan entri kamus atau fonem not jika perlu.
+3. Buka kembali Synthesizer V Studio 2. Atur bahasa not yang akan digunakan ke **Spanish** (bahasa Spanyol), lalu pilih kamus bahasa Indonesia yang sudah dipasang pada panel Dictionary. Kedua berkas muncul di sana sebagai kamus yang terpisah, jadi pilih yang sesuai dengan kebutuhan Anda.
+4. Masukkan lirik bahasa Indonesia. Periksa fonem yang dihasilkan dan dengarkan hasilnya. Sesuaikan entri kamus atau fonem not jika perlu.
 
-Kamus ini berisi pasangan kata dan pelafalannya, bukan mesin konversi ejaan ke bunyi bahasa Indonesia yang lengkap. Untuk kata yang belum tercakup, tambahkan entri pada panel Dictionary atau masukkan fonem X-SAMPA secara manual. Pemisahan suku kata tetap berguna ketika satu kata dinyanyikan pada beberapa not. Bedanya, Anda tidak perlu lagi memecah not hanya untuk meminjam bunyi dari bahasa lain.
+Setiap entri memuat `"phoneset": "xsampa"`, jadi begitu lirik cocok dengan sebuah entri, editor membaca entri tersebut sebagai X-SAMPA dengan sendirinya. Tidak ada opsi lain yang perlu diaktifkan agar kamus bekerja.
+
+Kamus ini berisi pasangan kata dan pelafalannya, bukan mesin konversi ejaan ke bunyi bahasa Indonesia yang lengkap. Untuk kata yang belum tercakup, tambahkan entri pada panel Dictionary atau masukkan fonem X-SAMPA secara manual. Pemisahan suku kata tetap diperlukan ketika satu kata dinyanyikan pada beberapa not. Bedanya, Anda tidak perlu lagi memecah not hanya untuk meminjam bunyi dari bahasa lain.
+
+### Kata yang tersebar di beberapa not
+Karena pemecahan suku kata melalui kamus kustom masih belum andal, `SynthV2Indonesian-syllables.json` memuat setiap suku kata bahasa Indonesia sebagai entri tersendiri. Ketika satu kata dinyanyikan pada lebih dari satu not, setiap not bisa berisi satu suku kata dan tetap menghasilkan fonem yang dimaksud. Kuncinya ditulis sesuai ejaan suku kata tersebut, termasuk digraf `ny`, `ng`, `sy`, dan `kh`; entri dengan awalan `?` mencakup suku kata yang dimulai dengan hentian glotal.
+
+Kedua berkas memakai inventaris fonem yang sama, sehingga tabel di bawah berlaku untuk keduanya.
 
 ### Memasang terjemahan antarmuka (Windows)
 1. Unduh [`id-id.txt`](id-id.txt).
@@ -125,7 +136,7 @@ Untuk memperbaiki atau menambahkan kata, ikuti format kamus yang sudah ada:
 }
 ```
 
-Tempatkan entri di dalam larik `data` pada tingkat teratas berkas JSON. Pastikan JSON tetap valid, termasuk penggunaan koma antar-entri.
+Tempatkan entri di dalam larik `data` pada tingkat teratas berkas JSON. Pastikan JSON tetap valid, termasuk penggunaan koma antar-entri. Tata letak sederhana inilah yang membuat berkasnya bisa dipakai ulang di luar editor: sebuah kunci, rangkaian X-SAMPA yang dipisahkan spasi, dan nama phoneset, sehingga skrip atau alat lain bisa membacanya langsung.
 
 ## Lisensi
 Berkas dukungan bahasa Indonesia dalam repositori ini dilisensikan dengan [Lisensi MIT](LICENSE).
