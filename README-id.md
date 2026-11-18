@@ -54,17 +54,25 @@ Karena pemecahan suku kata melalui kamus kustom masih belum andal, `SynthV2Indon
 
 Kedua berkas memakai inventaris fonem yang sama, sehingga tabel di bawah berlaku untuk keduanya.
 
-### Memasang terjemahan antarmuka (Windows)
+### Memasang terjemahan antarmuka
 1. Unduh [`id-id.txt`](id-id.txt).
-2. Tutup Synthesizer V Studio 2, lalu salin berkas ke:
+2. Tutup Synthesizer V Studio 2, lalu salin berkas ke folder yang sesuai dengan sistem operasi Anda. Anda mungkin memerlukan izin administrator.
 
+**Windows**
 ```text
 C:\ProgramData\Dreamtonics\Synthesizer V Studio 2\translations
 ```
 
-3. Buka kembali editor dan pilih **Bahasa Indonesia** pada pengaturan bahasa antarmuka. Mulai ulang jika diminta. Menyalin berkas ke `ProgramData` mungkin memerlukan izin administrator.
+**macOS**
+```text
+/Library/Application Support/Dreamtonics/Synthesizer V Studio 2/translations
+```
 
-Terjemahan antarmuka dan kamus pelafalan berdiri sendiri. Anda bisa memakai salah satunya tanpa memasang yang lain. Lokasi terjemahan antarmuka di atas berlaku untuk Windows; lokasi macOS dalam README ini hanya mencakup kamus.
+Di Finder, tekan **Command+Shift+G**, lalu tempel jalur di atas. Gunakan `/Library` yang berlaku untuk semua pengguna, bukan `~/Library`.
+
+3. Buka kembali editor dan pilih **Bahasa Indonesia** pada pengaturan bahasa antarmuka.
+
+Terjemahan antarmuka dan kamus pelafalan berdiri sendiri. Anda bisa memakai salah satunya tanpa memasang yang lain.
 
 ## Inventaris Fonem dan Contoh
 Kamus yang disertakan memakai **32 token X-SAMPA yang berbeda**. Tabel berikut menggambarkan entri yang ada, termasuk semivokal, hentian glotal, dan varian konsonan letup tanpa pelepasan. Huruf besar dan kecil dibedakan: `j` dan `J` mewakili bunyi yang berbeda. Pisahkan setiap token dengan spasi.

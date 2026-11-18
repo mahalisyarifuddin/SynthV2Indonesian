@@ -54,17 +54,25 @@ Because syllable splitting through custom dictionaries is still unreliable, `Syn
 
 Both files describe the same phoneme inventory, so the tables below apply to either one.
 
-### Install the UI translation (Windows)
+### Install the UI translation
 1. Download [`id-id.txt`](id-id.txt).
-2. Close Synthesizer V Studio 2 and copy the file into:
+2. Close Synthesizer V Studio 2 and copy the file into the folder for your operating system. You may need administrator permission.
 
+**Windows**
 ```text
 C:\ProgramData\Dreamtonics\Synthesizer V Studio 2\translations
 ```
 
-3. Reopen the editor and select **Bahasa Indonesia** in the interface language settings. Restart if prompted. Copying into `ProgramData` may require administrator permission.
+**macOS**
+```text
+/Library/Application Support/Dreamtonics/Synthesizer V Studio 2/translations
+```
 
-The UI translation and pronunciation dictionary are separate. You can use either without installing the other. The UI path above is for Windows; the macOS paths in this README cover the dictionary only.
+In Finder, press **Command+Shift+G** and paste the path above. Use the system-wide `/Library`, not `~/Library`.
+
+3. Reopen the editor and select **Bahasa Indonesia** in the interface language settings.
+
+The UI translation and pronunciation dictionary are separate. You can use either without installing the other.
 
 ## Phoneme Inventories and Examples
 The supplied dictionaries use **32 distinct X-SAMPA tokens**. These tables describe the actual entries, including glides, a glottal stop, and unreleased stop variants. Tokens are case-sensitive: `j` and `J` are different sounds. Separate tokens with spaces.
