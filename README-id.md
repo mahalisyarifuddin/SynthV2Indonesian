@@ -50,7 +50,7 @@ Setiap entri memuat `"phoneset": "xsampa"`, jadi begitu lirik cocok dengan sebua
 Kamus ini berisi pasangan kata dan pelafalannya, bukan mesin konversi ejaan ke bunyi bahasa Indonesia yang lengkap. Untuk kata yang belum tercakup, tambahkan entri pada panel Dictionary atau masukkan fonem X-SAMPA secara manual. Pemisahan suku kata tetap diperlukan ketika satu kata dinyanyikan pada beberapa not. Bedanya, Anda tidak perlu lagi memecah not hanya untuk meminjam bunyi dari bahasa lain.
 
 ### Kata yang tersebar di beberapa not
-Karena pemecahan suku kata melalui kamus kustom masih belum andal, `SynthV2Indonesian-syllables.json` memuat setiap suku kata bahasa Indonesia sebagai entri tersendiri. Ketika satu kata dinyanyikan pada lebih dari satu not, setiap not bisa berisi satu suku kata dan tetap menghasilkan fonem yang dimaksud. Kuncinya ditulis sesuai ejaan suku kata tersebut, termasuk digraf `ny`, `ng`, `sy`, dan `kh`; entri dengan awalan `?` mencakup suku kata yang dimulai dengan hentian glotal.
+Karena pemecahan suku kata melalui kamus kustom masih belum andal, `SynthV2Indonesian-syllables.json` memuat setiap suku kata bahasa Indonesia sebagai entri tersendiri. Ketika satu kata dinyanyikan pada lebih dari satu not, setiap not bisa berisi satu suku kata dan tetap menghasilkan fonem yang dimaksud. Kuncinya ditulis sesuai ejaan suku kata tersebut, termasuk digraf `ny`, `ng`, `sy`, dan `kh`; entri dengan awalan `?` mencakup suku kata yang dimulai dengan hentian glotal. Tanda `?` hanya digunakan sebagai penanda kunci pencarian; pelafalan yang disimpan menggunakan `cl` untuk penutupan glotal.
 
 Kedua berkas memakai inventaris fonem yang sama, sehingga tabel di bawah berlaku untuk keduanya.
 
@@ -118,7 +118,7 @@ Gunakan `e_o` dan `o_o` persis seperti yang tertulis di berkas. Jangan menyingka
 ### Hentian glotal dan konsonan letup tanpa pelepasan
 | Token | Bunyi | Contoh dalam kamus | Pelafalan tersimpan |
 | --- | --- | --- | --- |
-| `?` | Hentian glotal | berdoa | `b @ 4 d o_o ? a` |
+| `cl` | Hentian glotal | berdoa | `b @ 4 d o_o cl a` |
 | `p}` | p tanpa pelepasan | atap | `a t a p}` |
 | `t}` | t tanpa pelepasan | alat | `a l a t}` |
 | `k}` | k tanpa pelepasan | adik | `a d i k}` |

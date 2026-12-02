@@ -50,7 +50,7 @@ Each entry declares `"phoneset": "xsampa"`, so as soon as a lyric matches an ent
 The dictionary contains word-to-pronunciation entries, not a complete Indonesian spelling-to-sound engine. For words it doesn't cover, add an entry in the Dictionary panel or enter X-SAMPA phonemes manually. Normal musical syllable splitting is still needed when a word spans several notes; the change is that you no longer need to split notes just to borrow sounds from different languages.
 
 ### Words across several notes
-Because syllable splitting through custom dictionaries is still unreliable, `SynthV2Indonesian-syllables.json` covers every Indonesian syllable as an entry of its own. When a word spans more than one note, each note can hold one syllable and still resolve to the intended phonemes. Keys are written the way the syllables are spelled, including the digraphs `ny`, `ng`, `sy`, and `kh`; entries with a leading `?` cover glottal-stop onsets.
+Because syllable splitting through custom dictionaries is still unreliable, `SynthV2Indonesian-syllables.json` covers every Indonesian syllable as an entry of its own. When a word spans more than one note, each note can hold one syllable and still resolve to the intended phonemes. Keys are written the way the syllables are spelled, including the digraphs `ny`, `ng`, `sy`, and `kh`; entries with a leading `?` cover glottal-stop onsets. The `?` is a lookup-key marker only; stored pronunciations use `cl` for glottal closure.
 
 Both files describe the same phoneme inventory, so the tables below apply to either one.
 
@@ -118,7 +118,7 @@ Use `e_o` and `o_o` exactly as written in the file. Don't shorten them to `e` an
 ### Closure and unreleased stops
 | Token | Sound | Dictionary example | Stored pronunciation |
 | --- | --- | --- | --- |
-| `?` | Glottal stop | berdoa | `b @ 4 d o_o ? a` |
+| `cl` | Glottal stop | berdoa | `b @ 4 d o_o cl a` |
 | `p}` | Unreleased p | atap | `a t a p}` |
 | `t}` | Unreleased t | alat | `a l a t}` |
 | `k}` | Unreleased k | adik | `a d i k}` |
