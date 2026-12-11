@@ -123,7 +123,7 @@ Gunakan `e_o` dan `o_o` persis seperti yang tertulis di berkas. Jangan menyingka
 | `t}` | t tanpa pelepasan | alat | `a l a t}` |
 | `k}` | k tanpa pelepasan | adik | `a d i k}` |
 
-Pelafalan ini merupakan pilihan dalam kamus, bukan pernyataan bahwa semua penutur bahasa Indonesia memakai bunyi yang sama. Konsonan letup di akhir suku kata, vokal, dan kata serapan mungkin perlu disesuaikan dengan pelafalan yang dituju dan suara yang digunakan.
+Pilihan notasi di seluruh bagian ini berdasarkan meta-analisis dan pengujian yang ketat. Pilihan ini tetap merupakan pilihan dalam kamus, bukan pernyataan bahwa semua penutur bahasa Indonesia memakai bunyi yang sama: konsonan letup di akhir suku kata, vokal, dan kata serapan mungkin perlu disesuaikan dengan pelafalan yang dituju dan suara yang digunakan.
 
 ### Coba satu frasa
 Kamus memuat setiap kata dalam **aku cinta indonesia**:

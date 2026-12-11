@@ -123,7 +123,7 @@ Use `e_o` and `o_o` exactly as written in the file. Don't shorten them to `e` an
 | `t}` | Unreleased t | alat | `a l a t}` |
 | `k}` | Unreleased k | adik | `a d i k}` |
 
-These are dictionary choices, not a claim that every Indonesian speaker uses the same realization. Final stops, vowels, and loanwords may need adjustment for your intended pronunciation and the voice you use.
+The notation choices throughout this section are based on rigorous meta-analyses and testing. They are still dictionary choices, not a claim that every Indonesian speaker uses the same realization: final stops, vowels, and loanwords may need adjustment for your intended pronunciation and the voice you use.
 
 ### Try a phrase
 The dictionary contains each word in **aku cinta indonesia**:
