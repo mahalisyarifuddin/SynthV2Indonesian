@@ -1392,7 +1392,7 @@ language: Bahasa Indonesia
 "Turn this on to return the playhead to its original position when pausing the playback." = "Aktifkan opsi ini untuk mengembalikan penunjuk putar ke posisi semula saat pemutaran dihentikan sementara."
 "Metronome" = "Metronom"
 "Turn on/off a metronome sound that will play at every beat." = "Aktifkan/nonaktifkan bunyi metronom yang akan diputar pada setiap ketukan."
-"Loop Mode" = "Mode Pengulangan"
+"Loop Mode" = "Mode Putar Berulang"
 "Turn on/off the loop region for playback." = "Aktifkan/nonaktifkan wilayah pengulangan untuk pemutaran."
 "Tempo/Signature Lanes" = "Lajur Tempo/Tanda Birama"
 "Click here to show/hide the tempo and time signature lanes." = "Klik di sini untuk menampilkan/menyembunyikan lajur tempo dan tanda birama."
