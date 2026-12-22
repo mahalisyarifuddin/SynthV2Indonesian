@@ -26,6 +26,12 @@ Repositori ini akan terus hidup dan berkembang mengikuti pembaruan Synthesizer V
 ### Persyaratan
 Gunakan **Synthesizer V Studio 2 Pro 2.3.0 atau yang lebih baru**. Menurut Dreamtonics, banyak fitur 2.3.0 memerlukan **suara versi 205**. Perbarui suara yang didukung melalui Product Manager dan periksa ketersediaan pembaruan dari penyedia suara Anda.
 
+> **Catatan:** Windows dan macOS menyembunyikan sebagian folder di bawah ini. Cara menampilkannya:
+> - **Windows:** di File Explorer, aktifkan **View > Show > Hidden items** (Item tersembunyi). Untuk Windows 10: **View > Hidden items**.
+> - **macOS:** di Finder, tekan **Command+Shift+.** (titik).
+>
+> Hati-hati, jangan menghapus atau mengubah berkas lain di sana.
+
 ### Memasang kamus
 1. Unduh [`SynthV2Indonesian.json`](SynthV2Indonesian.json) dan [`SynthV2Indonesian-syllables.json`](SynthV2Indonesian-syllables.json).
 2. Tutup Synthesizer V Studio 2, lalu salin kedua berkas ke folder kamus bahasa Spanyol berikut. Buat folder tersebut jika belum ada.

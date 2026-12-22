@@ -26,6 +26,12 @@ This will be a living, breathing repository, following Synthesizer V updates wit
 ### Requirements
 Use **Synthesizer V Studio 2 Pro 2.3.0 or later**. Dreamtonics notes that many 2.3.0 features require **voice version 205**; update supported voices through the Product Manager and check availability for your voice provider.
 
+> **Note:** Windows and macOS hide some of the folders below. To see them:
+> - **Windows:** in File Explorer, turn on **View > Show > Hidden items** (Windows 10: **View > Hidden items**).
+> - **macOS:** in Finder, press **Command+Shift+.** (period).
+>
+> Be careful not to delete or change anything else there.
+
 ### Install the dictionary
 1. Download [`SynthV2Indonesian.json`](SynthV2Indonesian.json) and [`SynthV2Indonesian-syllables.json`](SynthV2Indonesian-syllables.json).
 2. Close Synthesizer V Studio 2 and copy both files into the Spanish dictionary folder below. Create the folder if needed.
