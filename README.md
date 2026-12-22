@@ -80,11 +80,11 @@ The supplied dictionaries use **32 distinct X-SAMPA tokens**. These tables descr
 ### Vowels
 | Token | Sound | Dictionary example | Stored pronunciation |
 | --- | --- | --- | --- |
-| `a` | a | aku | `a k u` |
+| `a` | a | aku | `a kk u` |
 | `i` | i | ibu | `i b u` |
-| `u` | u | aku | `a k u` |
+| `u` | u | aku | `a kk u` |
 | `e_o` | Mid e (e taling) | enak | `e_o n a k}` |
-| `@` | Schwa (e pepet) | empat | `@ m p a t}` |
+| `@` | Schwa (e pepet) | empat | `@ m pp a t}` |
 | `o_o` | Mid o | obat | `o_o b a t}` |
 
 Use `e_o` and `o_o` exactly as written in the file. Don't shorten them to `e` and `o` when copying these pronunciations.
@@ -92,34 +92,36 @@ Use `e_o` and `o_o` exactly as written in the file. Don't shorten them to `e` an
 ### Consonants and glides
 | Token | Sound / spelling cue | Dictionary example | Stored pronunciation |
 | --- | --- | --- | --- |
-| `p` | p | apa | `a p a` |
-| `b` | b | batu | `b a t u` |
-| `t` | t | satu | `s a t u` |
+| `pp` | p | apa | `a pp a` |
+| `b` | b | batu | `b a tt u` |
+| `tt` | t | satu | `s a tt u` |
 | `d` | d | dua | `d u a` |
-| `k` | k | kaki | `k a k i` |
+| `kk` | k | kaki | `kk a kk i` |
 | `g` | g | gigi | `g i g i` |
-| `tS` | c | cinta | `tS i n t a` |
+| `tS` | c | cinta | `tS i n tt a` |
 | `dZ` | j | ajak | `a dZ a k}` |
-| `m` | m | mata | `m a t a` |
+| `m` | m | mata | `m a tt a` |
 | `n` | n | nama | `n a m a` |
 | `J` | ny | nyanyi | `J a J i` |
 | `N` | ng | bunga | `b u N a` |
 | `f` | f | afdal | `a f d a l` |
-| `s` | s | satu | `s a t u` |
+| `s` | s | satu | `s a tt u` |
 | `z` | z | zaman | `z a m a n` |
-| `S` | sy | syukur | `S u k u 4` |
+| `S` | sy | syukur | `S u kk u 4` |
 | `x` | kh | khusus | `x u s u s` |
 | `h` | h | hari | `h a 4 i` |
 | `l` | l | lama | `l a m a` |
 | `4` | Tapped r | rasa | `4 a s a` |
-| `w` | w / glide | waktu | `w a k} t u` |
-| `j` | y / glide | yakin | `j a k i n` |
+| `w` | w / glide | waktu | `w a k} tt u` |
+| `j` | y / glide | yakin | `j a kk i n` |
+
+`pp`, `tt`, and `kk` are unaspirated stops, the same X-SAMPA symbols Synthesizer V uses for Mandarin `b`, `d`, and `g`. Indonesian *p*, *t*, and *k* are unaspirated, and in testing some voices aspirated plain `p`, `t`, and `k` unnaturally.
 
 ### Closure and unreleased stops
 | Token | Sound | Dictionary example | Stored pronunciation |
 | --- | --- | --- | --- |
 | `cl` | Glottal stop | berdoa | `b @ 4 d o_o cl a` |
-| `p}` | Unreleased p | atap | `a t a p}` |
+| `p}` | Unreleased p | atap | `a tt a p}` |
 | `t}` | Unreleased t | alat | `a l a t}` |
 | `k}` | Unreleased k | adik | `a d i k}` |
 
@@ -130,8 +132,8 @@ The dictionary contains each word in **aku cinta indonesia**:
 
 | Word | X-SAMPA |
 | --- | --- |
-| aku | `a k u` |
-| cinta | `tS i n t a` |
+| aku | `a kk u` |
+| cinta | `tS i n tt a` |
 | indonesia | `i n d o_o n e_o s i a` |
 
 For a correction or new word, follow the dictionary's existing format:

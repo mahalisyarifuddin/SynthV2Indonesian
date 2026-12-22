@@ -80,11 +80,11 @@ Kamus yang disertakan memakai **32 token X-SAMPA yang berbeda**. Tabel berikut m
 ### Vokal
 | Token | Bunyi | Contoh dalam kamus | Pelafalan tersimpan |
 | --- | --- | --- | --- |
-| `a` | a | aku | `a k u` |
+| `a` | a | aku | `a kk u` |
 | `i` | i | ibu | `i b u` |
-| `u` | u | aku | `a k u` |
+| `u` | u | aku | `a kk u` |
 | `e_o` | e madya (e taling) | enak | `e_o n a k}` |
-| `@` | Schwa (e pepet) | empat | `@ m p a t}` |
+| `@` | Schwa (e pepet) | empat | `@ m pp a t}` |
 | `o_o` | o madya | obat | `o_o b a t}` |
 
 Gunakan `e_o` dan `o_o` persis seperti yang tertulis di berkas. Jangan menyingkatnya menjadi `e` dan `o` saat menyalin pelafalan ini.
@@ -92,34 +92,36 @@ Gunakan `e_o` dan `o_o` persis seperti yang tertulis di berkas. Jangan menyingka
 ### Konsonan dan semivokal
 | Token | Bunyi / petunjuk ejaan | Contoh dalam kamus | Pelafalan tersimpan |
 | --- | --- | --- | --- |
-| `p` | p | apa | `a p a` |
-| `b` | b | batu | `b a t u` |
-| `t` | t | satu | `s a t u` |
+| `pp` | p | apa | `a pp a` |
+| `b` | b | batu | `b a tt u` |
+| `tt` | t | satu | `s a tt u` |
 | `d` | d | dua | `d u a` |
-| `k` | k | kaki | `k a k i` |
+| `kk` | k | kaki | `kk a kk i` |
 | `g` | g | gigi | `g i g i` |
-| `tS` | c | cinta | `tS i n t a` |
+| `tS` | c | cinta | `tS i n tt a` |
 | `dZ` | j | ajak | `a dZ a k}` |
-| `m` | m | mata | `m a t a` |
+| `m` | m | mata | `m a tt a` |
 | `n` | n | nama | `n a m a` |
 | `J` | ny | nyanyi | `J a J i` |
 | `N` | ng | bunga | `b u N a` |
 | `f` | f | afdal | `a f d a l` |
-| `s` | s | satu | `s a t u` |
+| `s` | s | satu | `s a tt u` |
 | `z` | z | zaman | `z a m a n` |
-| `S` | sy | syukur | `S u k u 4` |
+| `S` | sy | syukur | `S u kk u 4` |
 | `x` | kh | khusus | `x u s u s` |
 | `h` | h | hari | `h a 4 i` |
 | `l` | l | lama | `l a m a` |
 | `4` | r ketuk | rasa | `4 a s a` |
-| `w` | w / semivokal | waktu | `w a k} t u` |
-| `j` | y / semivokal | yakin | `j a k i n` |
+| `w` | w / semivokal | waktu | `w a k} tt u` |
+| `j` | y / semivokal | yakin | `j a kk i n` |
+
+`pp`, `tt`, dan `kk` adalah konsonan letup tanpa aspirasi, sama dengan simbol X-SAMPA yang dipakai Synthesizer V untuk `b`, `d`, dan `g` bahasa Mandarin. Bunyi *p*, *t*, dan *k* dalam bahasa Indonesia tidak beraspirasi, sedangkan saat diuji, beberapa suara memberi aspirasi yang tidak wajar pada `p`, `t`, dan `k` biasa.
 
 ### Hentian glotal dan konsonan letup tanpa pelepasan
 | Token | Bunyi | Contoh dalam kamus | Pelafalan tersimpan |
 | --- | --- | --- | --- |
 | `cl` | Hentian glotal | berdoa | `b @ 4 d o_o cl a` |
-| `p}` | p tanpa pelepasan | atap | `a t a p}` |
+| `p}` | p tanpa pelepasan | atap | `a tt a p}` |
 | `t}` | t tanpa pelepasan | alat | `a l a t}` |
 | `k}` | k tanpa pelepasan | adik | `a d i k}` |
 
@@ -130,8 +132,8 @@ Kamus memuat setiap kata dalam **aku cinta indonesia**:
 
 | Kata | X-SAMPA |
 | --- | --- |
-| aku | `a k u` |
-| cinta | `tS i n t a` |
+| aku | `a kk u` |
+| cinta | `tS i n tt a` |
 | indonesia | `i n d o_o n e_o s i a` |
 
 Untuk memperbaiki atau menambahkan kata, ikuti format kamus yang sudah ada:
